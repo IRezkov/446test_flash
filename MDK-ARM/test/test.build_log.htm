@@ -28,10 +28,13 @@ Project File Date:  12/23/2025
 *** Using Compiler 'V5.06 update 5 (build 528)', folder: 'C:\Program Files\keil\ARM\ARMCC\Bin'
 Build target 'test'
 compiling main.c...
+../Core/Src/main.c(106): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		var += 0.01;
+../Core/Src/main.c: 1 warning, 0 errors
 linking...
-Program Size: Code=3942 RO-data=510 RW-data=16 ZI-data=1704  
+Program Size: Code=5270 RO-data=510 RW-data=20 ZI-data=1700  
 FromELF: creating hex file...
-"test\test.axf" - 0 Error(s), 0 Warning(s).
+"test\test.axf" - 0 Error(s), 1 Warning(s).
 
 <h2>Software Packages used:</h2>
 
@@ -54,7 +57,7 @@ Package Vendor: Keil
 <h2>Collection of Component Files used:</h2>
 
    * Component: ARM::CMSIS:CORE:5.6.0
-Build Time Elapsed:  00:00:01
+Build Time Elapsed:  00:00:02
 </pre>
 </body>
 </html>

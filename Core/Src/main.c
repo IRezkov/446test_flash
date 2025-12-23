@@ -55,13 +55,15 @@ void SystemClock_Config(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-
+	float var;
+	float var1 = 0.01;
 /* USER CODE END 0 */
 
 /**
   * @brief  The application entry point.
   * @retval int
   */
+  
 int main(void)
 {
   /* USER CODE BEGIN 1 */
@@ -96,7 +98,14 @@ int main(void)
   while (1)
   {
     /* USER CODE END WHILE */
-	HAL_Delay(300);
+	  
+	for(long i=0; i<=100000; i++)
+	{
+		//var += var1; //6ms
+		//var += 0.01f; //6ms
+		var += 0.01; //102ms
+	}
+	
 	HAL_GPIO_TogglePin(LD2_GPIO_Port, LD2_Pin);
     /* USER CODE BEGIN 3 */
   }
